@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrición Clínica - Portfolio Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-brand-green: #1a4d44; /* Verde esmeralda profundo basado en el uniforme */
+            --color-brand-gold: #d4af37;  /* Dorado metálico elegante */
+            --color-soft-bg: #f8faf9;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-soft-bg);
+            color: #2d3748;
+        }
+        .serif-title {
+            font-family: 'Playfair Display', serif;
+        }
+        .green-bg {
+            background-color: var(--color-brand-green);
+        }
+        .green-text {
+            color: var(--color-brand-green);
+        }
+        .border-gold {
+            border-color: var(--color-brand-gold);
+        }
+        .gold-text {
+            color: var(--color-brand-gold);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1a4d44 0%, #2d5a27 100%);
+        }
+        .card-shadow {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header / Hero Section -->
+    <header class="hero-gradient text-white relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6 py-12 md:py-20 flex flex-col md:flex-row items-center gap-12">
+            <!-- Texto Principal -->
+            <div class="md:w-3/5 z-10 text-center md:text-left">
+                <span class="inline-block px-4 py-1 border border-gold gold-text text-xs font-bold uppercase tracking-widest mb-4 rounded-full">
+                    Nutrición Clínica Especializada
+                </span>
+                <h1 class="serif-title text-4xl md:text-6xl mb-6 leading-tight">
+                    Transforme su salud a través de la <span class="gold-text italic">alimentación personalizada</span>
+                </h1>
+                <p class="text-lg text-emerald-100 mb-8 max-w-lg mx-auto md:mx-0">
+                    Ciencia y empatía unidas para ofrecerte un bienestar óptimo y sostenible.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="#contacto" class="bg-white green-text px-8 py-3 rounded-full font-bold shadow-lg hover:bg-emerald-50 transition">
+                        Agendar Cita
+                    </a>
+                    <a href="#servicios" class="border border-white/30 px-8 py-3 rounded-full font-bold hover:bg-white/10 transition">
+                        Ver Servicios
+                    </a>
+                </div>
+            </div>
+
+            <!-- Contenedor de Imagen -->
+            <div class="md:w-2/5 relative">
+                <div class="relative w-full aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20">
+                    <!-- Representación de la imagen cargada -->
+                    <div class="absolute inset-0 bg-emerald-900/20 flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71f153673f?auto=format&fit=crop&q=80&w=800" 
+                             alt="Profesional de Nutrición" 
+                             class="w-full h-full object-cover"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="hidden flex-col items-center text-center p-8">
+                            <span class="text-5xl mb-4">👩‍⚕️</span>
+                            <p class="text-sm font-bold">[Tu Foto con Uniforme Verde y Gafas Doradas]</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Decoración Dorada -->
+                <div class="absolute -bottom-6 -right-6 w-32 h-32 border-b-4 border-r-4 border-gold rounded-br-3xl hidden md:block"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección de Filosofía -->
+    <section class="max-w-4xl mx-auto px-6 -mt-10 relative z-20">
+        <div class="bg-white p-8 md:p-12 rounded-3xl card-shadow border-t-4 border-gold text-center">
+            <h2 class="serif-title text-3xl green-text mb-6">Su Salud, Mi Prioridad</h2>
+            <p class="text-gray-600 leading-relaxed text-lg italic">
+                "Mi enfoque combina la ciencia de la nutrición clínica con un cuidado personalizado y empático, diseñado para ayudarle a alcanzar un estado de bienestar óptimo."
+            </p>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section id="servicios" class="max-w-6xl mx-auto px-6 py-20">
+        <div class="text-center mb-16">
+            <h2 class="serif-title text-4xl green-text mb-4">Servicios Especializados</h2>
+            <div class="w-20 h-1 bg-gold mx-auto"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Card de Servicio -->
+            <div class="bg-white p-8 rounded-2xl card-shadow hover:-translate-y-2 transition-transform">
+                <div class="w-12 h-12 green-bg rounded-xl flex items-center justify-center text-white text-2xl mb-6">🍎</div>
+                <h3 class="font-bold text-xl mb-3">Planes Personalizados</h3>
+                <p class="text-gray-500 text-sm">Diseño de guías únicas que se adaptan a su metabolismo, metas y estilo de vida real.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl card-shadow hover:-translate-y-2 transition-transform">
+                <div class="w-12 h-12 green-bg rounded-xl flex items-center justify-center text-white text-2xl mb-6">🎗️</div>
+                <h3 class="font-bold text-xl mb-3">Nutrición Oncológica</h3>
+                <p class="text-gray-500 text-sm">Soporte nutricional específico para mejorar la calidad de vida durante el tratamiento del cáncer.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl card-shadow hover:-translate-y-2 transition-transform">
+                <div class="w-12 h-12 green-bg rounded-xl flex items-center justify-center text-white text-2xl mb-6">🩺</div>
+                <h3 class="font-bold text-xl mb-3">Patologías Digestivas</h3>
+                <p class="text-gray-500 text-sm">Tratamiento dietético para condiciones del sistema digestivo y salud gastrointestinal.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl card-shadow hover:-translate-y-2 transition-transform">
+                <div class="w-12 h-12 green-bg rounded-xl flex items-center justify-center text-white text-2xl mb-6">⚖️</div>
+                <h3 class="font-bold text-xl mb-3">Trastornos Alimentarios</h3>
+                <p class="text-gray-500 text-sm">Enfoque comprensivo y multidisciplinario para abordar la conducta alimentaria.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl card-shadow hover:-translate-y-2 transition-transform">
+                <div class="w-12 h-12 green-bg rounded-xl flex items-center justify-center text-white text-2xl mb-6">📏</div>
+                <h3 class="font-bold text-xl mb-3">Valoración Antropométrica</h3>
+                <p class="text-gray-500 text-sm">Mediciones precisas y análisis de composición corporal para un seguimiento real.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl card-shadow hover:-translate-y-2 transition-transform">
+                <div class="w-12 h-12 green-bg rounded-xl flex items-center justify-center text-white text-2xl mb-6">✨</div>
+                <h3 class="font-bold text-xl mb-3">Paquetes Nutricionales</h3>
+                <p class="text-gray-500 text-sm">Programas estructurados de acompañamiento continuo para asegurar resultados.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="bg-white py-20 border-t border-gray-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="bg-emerald-50 rounded-3xl overflow-hidden flex flex-col md:flex-row shadow-xl">
+                <div class="md:w-1/2 p-12 green-bg text-white">
+                    <h2 class="serif-title text-3xl mb-6">Información de Contacto</h2>
+                    <p class="mb-8 text-emerald-100">Estoy aquí para acompañarte en tu proceso de cambio. Contáctame por cualquiera de estos medios:</p>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-center gap-4">
+                            <span class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">📍</span>
+                            <span>[Tu Dirección / Consultas Online]</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">📞</span>
+                            <span>[Tu número de teléfono]</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">📧</span>
+                            <span>[Tu correo electrónico profesional]</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 p-12 bg-white flex items-center justify-center text-center">
+                    <div>
+                        <h3 class="serif-title text-2xl green-text mb-4">¿Deseas una consulta?</h3>
+                        <p class="text-gray-500 mb-8">Dé el primer paso hacia una vida más saludable hoy mismo.</p>
+                        <button class="green-bg text-white px-10 py-4 rounded-full font-bold hover:bg-emerald-900 transition w-full shadow-lg">
+                            Enviar Mensaje por WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 text-center text-gray-400 text-xs">
+        <p class="mb-2">&copy; 2026 Nutricionista Clínica Integral. Todos los derechos reservados.</p>
+        <p class="px-6 max-w-2xl mx-auto italic">Descargo de responsabilidad: La información proporcionada es con fines informativos y no sustituye el diagnóstico o tratamiento de un profesional médico.</p>
+    </footer>
+
+</body>
+</html>
